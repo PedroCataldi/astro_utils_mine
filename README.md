@@ -21,8 +21,8 @@ Custom Python utilities for astrophysical data analysis and visualisation
 Clone the repository and add it to your Python path:
 
 ```bash
-git clone https://github.com/PedroCataldi/astro-utils.git
-cd astro-utils
+git clone https://github.com/PedroCataldi/astro_utils_mine
+cd astro_utils_mine
 pip install -e .
 ```
 
